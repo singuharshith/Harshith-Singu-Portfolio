@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harshith Singu — AI & Deep Learning Engineer</title>
+    <meta name="description" content="World-class cinematic engineering portfolio of Harshith Singu, an AI & Deep Learning Engineer specialized in computer vision, deep neural networks, and physical telemetry.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function(){
+            emailjs.init({
+                publicKey: "4ZhH5MEuXOkGLapMW",
+            });
+        })();
+    </script>
+</head>
+<body>
+    <!-- Custom Two-Layer Magnetic Cursor -->
+    <div id="custom-cursor">
+        <div class="cursor-inner"></div>
+        <div class="cursor-outer"></div>
+    </div>
+
+    <!-- Millimeter Blueprint Grid Overlays & Crosshairs -->
+    <div class="blueprint-overlay">
+        <div class="grid-crosshair tl-cross">+</div>
+        <div class="grid-crosshair tr-cross">+</div>
+        <div class="grid-crosshair bl-cross">+</div>
+        <div class="grid-crosshair br-cross">+</div>
+        <div class="grid-ruler top-ruler"></div>
+        <div class="grid-ruler left-ruler"></div>
+    </div>
+
+    <!-- Ambient Dynamic Background -->
+    <div class="ambient-background">
+        <!-- High-Performance WebGL 3D Canvas -->
+        <canvas id="webgl-canvas"></canvas>
+    </div>
+
+    <!-- Fixed Vertical Diamond Navigation (Left Side) - Exactly 6 Sections -->
+    <nav id="diamond-nav">
+        <ul>
+            <li class="active" data-scene="hero"><a href="#hero"><span class="diamond">◇</span><span class="label">Begin</span></a></li>
+            <li data-scene="philosophy"><a href="#philosophy"><span class="diamond">◇</span><span class="label">Vision</span></a></li>
+            <li data-scene="projects"><a href="#projects"><span class="diamond">◇</span><span class="label">Works</span></a></li>
+            <li data-scene="capabilities"><a href="#capabilities"><span class="diamond">◇</span><span class="label">Expertise</span></a></li>
+            <li data-scene="timeline"><a href="#timeline"><span class="diamond">◇</span><span class="label">Journey</span></a></li>
+            <li data-scene="contact"><a href="#contact"><span class="diamond">◇</span><span class="label">Connect</span></a></li>
+        </ul>
+    </nav>
+
+    <!-- Top Fixed Navigation Header -->
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-text font-serif">H. SINGU</span>
+            <span class="pulse-dot online"></span>
+        </div>
+        <nav class="top-nav font-mono">
+            <a href="#projects" class="nav-link">WORKS</a>
+            <a href="#capabilities" class="nav-link">EXPERTISE</a>
+            <a href="#timeline" class="nav-link">TIMELINE</a>
+            <a href="#contact" class="nav-link cta-nav">GET IN TOUCH</a>
+        </nav>
+    </header>
+
+    <!-- Full-Screen Scroll Snapping Container -->
+    <main class="scroll-container">
+        
+        <!-- SECTION 01: HERO -->
+        <section id="hero" class="scene scroll-section" data-scene="hero">
+            <div class="scene-inner">
+                <div class="hero-status-wrapper">
+                    <div class="status-card glow-card">
+                        <span class="status-indicator animate-pulse green-pulse"></span>
+                        <span class="status-text font-mono">AI INFERENCE PIPELINES & SYSTEMS RESEARCH // DEPLOYMENT READY</span>
+                    </div>
+                </div>
+
+                <div class="hero-main-content">
+                    <p class="hero-greeting font-mono">AI & DEEP LEARNING ENGINEER</p>
+                    <h1 class="hero-name font-serif">Harshith <span class="italic text-highlight">Singu</span></h1>
+                    <h2 class="hero-tagline font-serif">Pioneering intelligent voice networks and real-time computer vision systems.</h2>
+                    <p class="hero-subtext font-sans">I design advanced neural architectures, train custom deep learning models, and engineer high-performance physical systems that connect computing with the real world.</p>
+                </div>
+
+                <!-- Interactive Typewriter cycling through 4 specializations -->
+                <div class="typewriter-console font-mono">
+                    <span class="console-prompt">&gt;</span> <span id="typewriter-text"></span><span class="typewriter-cursor">|</span>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary font-mono">
+                        <span>EXPLORE PROJECTS &rarr;</span>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary font-mono">
+                        <span>GET IN TOUCH</span>
+                    </a>
+                </div>
+
+                <div class="scroll-indicator">
+                    <span class="scroll-line"></span>
+                    <span class="scroll-text font-mono">SCROLL TO EXPLORE</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 02: PHILOSOPHY / ABOUT -->
+        <section id="philosophy" class="scene scroll-section" data-scene="philosophy">
+            <div class="scene-inner grid-two-cols">
+                <div class="philosophy-text-wrapper">
+                    <span class="section-label font-mono">01 // APPROACH</span>
+                    <h3 class="pull-quote font-serif italic text-highlight">"Connecting deep intelligence to the human experience."</h3>
+                    <div class="philosophy-body font-sans">
+                        <p>I believe artificial intelligence shouldn't exist inside isolated servers. It should interact with the physical world to solve real-world human problems. My engineering approach combines rigorous deep neural design with practical, hands-on implementation.</p>
+                        <p>From optimizing YOLOv8 models for real-time edge detection to engineering intelligent voice conversational systems, I craft software that sees, hears, and acts. Every line of code must translate into tangible value.</p>
+                    </div>
+                    
+                    <!-- Interactive AI Decision Pipeline -->
+                    <div class="neural-network-card glass-card">
+                        <span class="card-label font-mono"><i data-lucide="cpu"></i> AI DECISION PIPELINE // REAL-TIME INFERENCE FLOW</span>
+                        <div class="neural-net-svg-container">
+                            <svg class="pipeline-svg" viewBox="0 0 600 120">
+                                <!-- Base Pathway Lines -->
+                                <line class="pipeline-line line-1" x1="60" y1="60" x2="180" y2="60" />
+                                <line class="pipeline-line line-2" x1="180" y1="60" x2="300" y2="60" />
+                                <line class="pipeline-line line-3" x1="300" y1="60" x2="420" y2="60" />
+                                <line class="pipeline-line line-4" x1="420" y1="60" x2="540" y2="60" />
+                                
+                                <!-- Flowing Signal Overlay Circles (Animated) -->
+                                <circle class="pipeline-signal sig-1" cx="60" cy="60" r="3" />
+                                <circle class="pipeline-signal sig-2" cx="180" cy="60" r="3" />
+                                <circle class="pipeline-signal sig-3" cx="300" cy="60" r="3" />
+                                <circle class="pipeline-signal sig-4" cx="420" cy="60" r="3" />
+
+                                <!-- INPUT Node (60, 60) -->
+                                <g class="pipeline-node" data-node="input" transform="translate(60, 60)">
+                                    <circle class="node-glow" cx="0" cy="0" r="16" />
+                                    <circle class="node-ring" cx="0" cy="0" r="11" />
+                                    <circle class="node-core" cx="0" cy="0" r="5" />
+                                    <text class="node-label font-mono" x="0" y="32">INPUT</text>
+                                    <text class="node-sublabel font-mono" x="0" y="-22">CAMERA</text>
+                                </g>
+
+                                <!-- VISION Node (180, 60) -->
+                                <g class="pipeline-node" data-node="vision" transform="translate(180, 60)">
+                                    <circle class="node-glow" cx="0" cy="0" r="16" />
+                                    <circle class="node-ring" cx="0" cy="0" r="11" />
+                                    <circle class="node-core" cx="0" cy="0" r="5" />
+                                    <text class="node-label font-mono" x="0" y="32">VISION</text>
+                                    <text class="node-sublabel font-mono" x="0" y="-22">OPENCV</text>
+                                </g>
+
+                                <!-- INFERENCE Node (300, 60) -->
+                                <g class="pipeline-node" data-node="inference" transform="translate(300, 60)">
+                                    <circle class="node-glow" cx="0" cy="0" r="16" />
+                                    <circle class="node-ring" cx="0" cy="0" r="11" />
+                                    <circle class="node-core" cx="0" cy="0" r="5" />
+                                    <text class="node-label font-mono" x="0" y="32">INFERENCE</text>
+                                    <text class="node-sublabel font-mono" x="0" y="-22">YOLOV8/DL</text>
+                                </g>
+
+                                <!-- DECISION Node (420, 60) -->
+                                <g class="pipeline-node" data-node="decision" transform="translate(420, 60)">
+                                    <circle class="node-glow" cx="0" cy="0" r="16" />
+                                    <circle class="node-ring" cx="0" cy="0" r="11" />
+                                    <circle class="node-core" cx="0" cy="0" r="5" />
+                                    <text class="node-label font-mono" x="0" y="32">DECISION</text>
+                                    <text class="node-sublabel font-mono" x="0" y="-22">LOGIC</text>
+                                </g>
+
+                                <!-- ACTION Node (540, 60) -->
+                                <g class="pipeline-node" data-node="action" transform="translate(540, 60)">
+                                    <circle class="node-glow" cx="0" cy="0" r="16" />
+                                    <circle class="node-ring" cx="0" cy="0" r="11" />
+                                    <circle class="node-core" cx="0" cy="0" r="5" />
+                                    <text class="node-label font-mono" x="0" y="32">ACTION</text>
+                                    <text class="node-sublabel font-mono" x="0" y="-22">ACTUATE</text>
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="neural-metrics font-mono">
+                            <span>PIPELINE STATUS: <span id="pipeline-status" class="highlight">STABLE (IDLE)</span></span>
+                            <span>LATENCY: <span class="highlight">4.2ms</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stats 2x2 Grid with scroll-bound counters -->
+                <div class="philosophy-stats-grid font-mono">
+                    <div class="stat-card glass-card">
+                        <h3 class="stat-number font-serif" data-val="8">0</h3>
+                        <p class="stat-label">SYSTEMS DEPLOYED</p>
+                        <span class="stat-subtext">Active IoT devices, neural pipelines, and hardware seals built.</span>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <h3 class="stat-number font-serif" data-val="87">0%</h3>
+                        <p class="stat-label">ACCURACY OPTIMIZED</p>
+                        <span class="stat-subtext">Reduction in false positives for Hawker Detection CV model.</span>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <h3 class="stat-number font-serif" data-val="20">TOP 0</h3>
+                        <p class="stat-label">SAMVED HACKATHON</p>
+                        <span class="stat-subtext">Ranked among top national hardware teams out of 1,000+ entries.</span>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <h3 class="stat-number font-serif" data-val="8">0</h3>
+                        <p class="stat-label">AI SPECIALIZATIONS</p>
+                        <span class="stat-subtext">Accredited machine learning credentials from Infosys Springboard.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 03: FLAGSHIP PROJECTS -->
+        <section id="projects" class="scene scroll-section" data-scene="projects">
+            <div class="scene-inner projects-page-inner">
+                <div class="projects-section-header">
+                    <div class="section-title-box">
+                        <span class="section-label font-mono">02 // FEATURED PROJECTS</span>
+                        <h2 class="section-title font-serif">Flagship Projects</h2>
+                    </div>
+                    
+                    <!-- Filter Tabs -->
+                    <div class="projects-filters font-mono">
+                        <button class="filter-btn active" data-filter="all">ALL</button>
+                        <button class="filter-btn" data-filter="ai-ml">AI / ML</button>
+                        <button class="filter-btn" data-filter="iot-hw">IoT / HARDWARE</button>
+                    </div>
+                </div>
+                
+                <!-- Sleek Hover-Accordion Project Bars -->
+                <div class="projects-vertical-stack">
+                    
+                    <!-- PROJECT 1: AURA AI Voice Platform -->
+                    <div class="project-slide glass-card" data-category="ai-ml">
+                        <div class="project-slide-inner grid-two-cols">
+                            <div class="project-info">
+                                <span class="project-num font-mono">01 / VOICE AI</span>
+                                <h3 class="project-slide-title font-serif">AURA AI Voice Platform</h3>
+                                <p class="project-description">A production-deployed AI voice assistant with real-time voice interaction, animated transcript handling, and generative AI integration. Built with React + Flask + Vapi AI. Session tracking, call history, live waveform visualization.</p>
+                                <div class="project-tech-tags font-mono">
+                                    <span>React 19</span>
+                                    <span>Flask</span>
+                                    <span>Vapi AI</span>
+                                    <span>REST APIs</span>
+                                    <span>WebSockets</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://github.com/singuharshith" target="_blank" class="project-link-btn font-mono">SOURCE</a>
+                                    <span class="badge font-mono">LIVE DEPLOYMENT</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Animated Waveform SVG panel -->
+                            <div class="panel-visual wave-visual">
+                                <svg class="visual-svg" viewBox="0 0 200 100">
+                                    <path class="animated-sine-wave path-1" d="M10,50 Q30,20 50,50 T90,50 T130,50 T170,50 T190,50" />
+                                    <path class="animated-sine-wave path-2" d="M10,50 Q30,80 50,50 T90,50 T130,50 T170,50 T190,50" stroke-delay="1s" />
+                                    <path class="animated-sine-wave path-3" d="M10,50 Q30,35 50,50 T90,50 T130,50 T170,50 T190,50" stroke-delay="2s" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <!-- PROJECT 2: Hawker Detection Engine -->
+                    <div class="project-slide glass-card" data-category="ai-ml">
+                        <div class="project-slide-inner grid-two-cols">
+                            <div class="project-info">
+                                <span class="project-num font-mono">02 / COMPUTER VISION</span>
+                                <h3 class="project-slide-title font-serif">Hawker Detection Engine</h3>
+                                <p class="project-description">Real-time computer vision system using YOLOv8 to detect unauthorized hawkers in restricted zones. 87% false positive reduction via engineered 10-second persistence timer. Auto email alerts with snapshot evidence. Handles webcam and recorded video inputs.</p>
+                                <div class="project-tech-tags font-mono">
+                                    <span>Python</span>
+                                    <span>YOLOv8</span>
+                                    <span>OpenCV</span>
+                                    <span>Road Segmentation</span>
+                                    <span>Email Automation</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://github.com/singuharshith" target="_blank" class="project-link-btn font-mono">SOURCE</a>
+                                    <span class="badge font-mono">RESEARCH PROJECT</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Animated Bounding Box visualizer panel -->
+                            <div class="panel-visual bbox-visual">
+                                <div class="reticle-frame">
+                                    <div class="drawing-bbox">
+                                        <span class="detection-label font-mono">HAWKER: 94%</span>
+                                    </div>
+                                    <span class="corner-bracket top-left"></span>
+                                    <span class="corner-bracket top-right"></span>
+                                    <span class="corner-bracket bottom-left"></span>
+                                    <span class="corner-bracket bottom-right"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <!-- PROJECT 3: Smart IoT Prosthetic Hand -->
+                    <div class="project-slide glass-card" data-category="iot-hw">
+                        <div class="project-slide-inner grid-two-cols">
+                            <div class="project-info">
+                                <span class="project-num font-mono">03 / IOT & HARDWARE</span>
+                                <h3 class="project-slide-title font-serif">Smart IoT Prosthetic Hand</h3>
+                                <p class="project-description">Arduino-driven prosthetic with servo motor actuation, IR sensor input detection, and fully custom 3D-printed enclosure. Demonstrated live at IoT Expo 2025 to industry professionals. Complete hardware-software integration.</p>
+                                <div class="project-tech-tags font-mono">
+                                    <span>Arduino C</span>
+                                    <span>Servo Motors</span>
+                                    <span>IR Sensors</span>
+                                    <span>3D Printing</span>
+                                    <span>CAD Design</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://github.com/singuharshith" target="_blank" class="project-link-btn font-mono">SOURCE</a>
+                                    <span class="badge font-mono">IOT EXPO 2025</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Animated SVG Hand Schematic visualizer panel -->
+                            <div class="panel-visual hand-visual">
+                                <svg class="hand-svg" viewBox="0 0 100 100">
+                                    <!-- Palm -->
+                                    <path d="M30,70 L30,45 Q40,40 50,45 L50,70 Z" fill="none" stroke="#d4af6a" stroke-width="1.5" />
+                                    <!-- Fingers (animated connections) -->
+                                    <circle class="hand-joint j-thumb" cx="24" cy="50" r="2.5" />
+                                    <line class="hand-finger f-thumb" x1="30" y1="55" x2="16" y2="44" stroke="#d4af6a" stroke-width="1.5" />
+                                    
+                                    <circle class="hand-joint j-index" cx="35" cy="30" r="2.5" />
+                                    <line class="hand-finger f-index" x1="35" y1="42" x2="35" y2="18" stroke="#d4af6a" stroke-width="1.5" />
+                                    
+                                    <circle class="hand-joint j-middle" cx="43" cy="27" r="2.5" />
+                                    <line class="hand-finger f-middle" x1="43" y1="43" x2="43" y2="14" stroke="#d4af6a" stroke-width="1.5" />
+                                    
+                                    <circle class="hand-joint j-ring" cx="50" cy="32" r="2.5" />
+                                    <line class="hand-finger f-ring" x1="48" y1="45" x2="52" y2="20" stroke="#d4af6a" stroke-width="1.5" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <!-- PROJECT 4: Smart Tampering Detection System -->
+                    <div class="project-slide glass-card" data-category="iot-hw">
+                        <div class="project-slide-inner grid-two-cols">
+                            <div class="project-info">
+                                <span class="project-num font-mono">04 / IOT & SECURITY</span>
+                                <h3 class="project-slide-title font-serif">Tamper Sec Lock</h3>
+                                <p class="project-description">A robust integrated defense system blocking unauthorized physical tampering of critical infrastructure. Uses active ESP32 sensor telemetry, real-time alert triggers, and instant database sync. Claimed GITAM's 3rd Place SIH selection prize.</p>
+                                <div class="project-tech-tags font-mono">
+                                    <span>Arduino C</span>
+                                    <span>ESP32</span>
+                                    <span>Telemetry</span>
+                                    <span>Real-time DB</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="https://github.com/singuharshith" target="_blank" class="project-link-btn font-mono">SOURCE</a>
+                                    <span class="badge prize font-mono">SIH CAMPUS WINNER (3RD PLACE)</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Animated PCB schematic visualizer panel -->
+                            <div class="panel-visual pcb-visual">
+                                <svg class="pcb-svg" viewBox="0 0 100 100">
+                                    <rect x="25" y="20" width="50" height="60" rx="4" fill="none" stroke="#d4af6a" stroke-width="1" />
+                                    <circle cx="50" cy="50" r="10" fill="none" stroke="#d4af6a" stroke-width="1.5" />
+                                    <line class="pcb-line line-1" x1="25" y1="35" x2="10" y2="35" stroke="var(--accent-gold)" stroke-width="1.5" />
+                                    <line class="pcb-line line-2" x1="25" y1="50" x2="10" y2="50" stroke="var(--accent-gold-light)" stroke-width="1.5" stroke-dasharray="2" />
+                                    <line class="pcb-line line-3" x1="75" y1="35" x2="90" y2="35" stroke="var(--accent-gold)" stroke-width="1.5" />
+                                    <line class="pcb-line line-4" x1="75" y1="65" x2="90" y2="65" stroke="var(--accent-gold-light)" stroke-width="1.5" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 04: EXPERTISE & SKILLS -->
+        <section id="capabilities" class="scene scroll-section" data-scene="capabilities">
+            <div class="scene-inner">
+                <span class="section-label font-mono">03 // SPECIALIZATIONS</span>
+                <h2 class="section-title font-serif">Expertise & Skills</h2>
+                
+                <div class="capabilities-grid">
+                    
+                    <!-- Card 1: DL & CV -->
+                    <div class="capability-card glass-card glow-card">
+                        <div class="cap-header">
+                            <div class="cap-icon-box">
+                                <svg class="cap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1 0-3.88 2.5 2.5 0 0 1 0-3.88 2.5 2.5 0 0 1 0-3.88A2.5 2.5 0 0 1 9.5 2z" />
+                                    <path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 0-3.88 2.5 2.5 0 0 0 0-3.88 2.5 2.5 0 0 0 0-3.88A2.5 2.5 0 0 0 14.5 2z" />
+                                </svg>
+                            </div>
+                            <h3 class="cap-title font-serif">Deep Learning & CV</h3>
+                        </div>
+                        <p class="cap-description font-sans">Creating highly precise tracking models, segmented filters, and image classification algorithms.</p>
+                        <ul class="cap-list font-mono">
+                            <li><span class="gold-check">✓</span> YOLOv8 Object Detection</li>
+                            <li><span class="gold-check">✓</span> Road & Segment Masking</li>
+                            <li><span class="gold-check">✓</span> Custom OpenCV Architectures</li>
+                            <li><span class="gold-check">✓</span> TensorFlow / Deep Learning</li>
+                            <li><span class="gold-check">✓</span> Prompt Engineering & GenAI</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 2: IoT & Smart Hardware -->
+                    <div class="capability-card glass-card glow-card">
+                        <div class="cap-header">
+                            <div class="cap-icon-box">
+                                <svg class="cap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="2" y="2" width="20" height="20" rx="2" />
+                                    <circle cx="12" cy="12" r="4" />
+                                    <line x1="12" y1="2" x2="12" y2="8" />
+                                    <line x1="12" y1="16" x2="12" y2="22" />
+                                    <line x1="2" y1="12" x2="8" y2="12" />
+                                    <line x1="16" y1="12" x2="22" y2="12" />
+                                </svg>
+                            </div>
+                            <h3 class="cap-title font-serif">IoT & Smart Hardware</h3>
+                        </div>
+                        <p class="cap-description font-sans">Wiring responsive, low-latency firmware boards that connect physical inputs to remote databases.</p>
+                        <ul class="cap-list font-mono">
+                            <li><span class="gold-check">✓</span> ESP32 & Arduino C</li>
+                            <li><span class="gold-check">✓</span> PCB Design & Debugging</li>
+                            <li><span class="gold-check">✓</span> Real-time Telemetry Systems</li>
+                            <li><span class="gold-check">✓</span> Sensor & Actuator Controls</li>
+                            <li><span class="gold-check">✓</span> 3D Printing & CAD</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 3: Intelligent Interfaces -->
+                    <div class="capability-card glass-card glow-card">
+                        <div class="cap-header">
+                            <div class="cap-icon-box">
+                                <svg class="cap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                                    <polyline points="2 17 12 22 22 17" />
+                                    <polyline points="2 12 12 17 22 12" />
+                                </svg>
+                            </div>
+                            <h3 class="cap-title font-serif">Intelligent Interfaces</h3>
+                        </div>
+                        <p class="cap-description font-sans">Designing highly responsive web layouts, modular components, and fast communication protocols.</p>
+                        <ul class="cap-list font-mono">
+                            <li><span class="gold-check">✓</span> React 19 / Vite</li>
+                            <li><span class="gold-check">✓</span> Python Flask Backends</li>
+                            <li><span class="gold-check">✓</span> REST APIs & WebSockets</li>
+                            <li><span class="gold-check">✓</span> Generative AI Integration</li>
+                            <li><span class="gold-check">✓</span> Elegant Visual Hierarchy</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Horizontal scrolling tech badge list -->
+                <div class="tech-marquee-wrapper">
+                    <div class="tech-marquee font-mono">
+                        <span class="badge-pill">Python</span>
+                        <span class="badge-pill">JavaScript</span>
+                        <span class="badge-pill">React</span>
+                        <span class="badge-pill">Flask</span>
+                        <span class="badge-pill">YOLOv8</span>
+                        <span class="badge-pill">OpenCV</span>
+                        <span class="badge-pill">TensorFlow</span>
+                        <span class="badge-pill">Arduino C</span>
+                        <span class="badge-pill">SQL</span>
+                        <span class="badge-pill">ESP32</span>
+                        <span class="badge-pill">Docker</span>
+                        <span class="badge-pill">Linux</span>
+                        <span class="badge-pill">Git</span>
+                        <span class="badge-pill">Vite</span>
+                        <span class="badge-pill">NLP</span>
+                        <span class="badge-pill">Prompt Engineering</span>
+                        <span class="badge-pill">CAD</span>
+                        <span class="badge-pill">3D Printing</span>
+                        <span class="badge-pill">Agile/Scrum</span>
+                        <span class="badge-pill">DSA</span>
+                        <span class="badge-pill">DBMS</span>
+                        <span class="badge-pill">OOP</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 05: TIMELINE & PATH -->
+        <section id="timeline" class="scene scroll-section" data-scene="timeline">
+            <div class="scene-inner timeline-page-inner">
+                <span class="section-label font-mono">04 // JOURNEY</span>
+                <h2 class="section-title font-serif">Timeline & Path</h2>
+                
+                <div class="timeline-grid-layout">
+                    <!-- Central Golden Progress Bar line (Drawn dynamically via scroll) -->
+                    <div class="timeline-vertical-line">
+                        <svg class="timeline-svg-line" width="10" height="100%">
+                            <line class="timeline-draw-path" x1="5" y1="0" x2="5" y2="100%" />
+                        </svg>
+                    </div>
+                    
+                    <!-- Left Column (Branching Milestones) -->
+                    <div class="timeline-col-left">
+                        
+                        <!-- Milestone 1: SAMVED -->
+                        <div class="timeline-card glass-card font-mono">
+                            <span class="v-timeline-date">2026 // COMPETITION</span>
+                            <h3 class="v-timeline-title font-serif">SAMVED National Hackathon</h3>
+                            <h4 class="v-timeline-org">NATIONAL TOP 20</h4>
+                            <p class="v-timeline-p">Ranked in the Top 20 teams out of 1,000+ national submissions for building complex AI/innovation systems and presenting prototypes to grand juries.</p>
+                        </div>
+                        
+                        <!-- Milestone 3: Makerspace Intern -->
+                        <div class="timeline-card glass-card font-mono">
+                            <span class="v-timeline-date">DECEMBER 2024 – SEPTEMBER 2025</span>
+                            <h3 class="v-timeline-title font-serif">IoT Systems Engineer</h3>
+                            <h4 class="v-timeline-org">HARDWARE INNOVATION LABS</h4>
+                            <p class="v-timeline-p">Prototyped 8+ high-performance ESP32 and Arduino telemetry circuits. Spearheaded 5+ technical workshops covering PCB layout design, firmware calibration, and physical-digital system integration for 50+ junior engineers.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Center Spacer -->
+                    <div class="timeline-center-spacer">
+                        <div class="v-timeline-dot spacer-dot-1"></div>
+                        <div class="v-timeline-dot spacer-dot-2"></div>
+                    </div>
+                    
+                    <!-- Right Column (Branching Milestones) -->
+                    <div class="timeline-col-right">
+                        
+                        <!-- Milestone 2: Intelligent Voice Platform -->
+                        <div class="timeline-card glass-card font-mono">
+                            <span class="v-timeline-date">2025 // SYSTEM DEPLOYMENT</span>
+                            <h3 class="v-timeline-title font-serif">Intelligent Voice Assistant & Platform</h3>
+                            <h4 class="v-timeline-org">AURA AI PLATFORM</h4>
+                            <p class="v-timeline-p">Successfully architected and deployed AURA AI, an expressive voice network assistant utilizing Flask WebSockets, low-latency audio capture pipelines, and custom LLM inference APIs to serve stable voice interaction with dynamic waveform feedback.</p>
+                        </div>
+                        
+                        <!-- Milestone 4: SIH 2025 Winner -->
+                        <div class="timeline-card glass-card font-mono">
+                            <span class="v-timeline-date">SIH 2025 // HACKATHON</span>
+                            <h3 class="v-timeline-title font-serif">SIH 3rd Place Innovation Award</h3>
+                            <h4 class="v-timeline-org">SMART INDIA SECURITY SELECTION</h4>
+                            <p class="v-timeline-p">Awarded 3rd place in the national selection loop for engineering an integrated active ESP32 sensor shield, securing critical infrastructure cabinets from physical tampering through real-time telemetry pipelines.</p>
+                        </div>
+
+                        <!-- Milestone 5: IoT Expo 2025 -->
+                        <div class="timeline-card glass-card font-mono">
+                            <span class="v-timeline-date">IOT EXPO 2025 // EXHIBITION</span>
+                            <h3 class="v-timeline-title font-serif">Prosthetic Hand Demonstration</h3>
+                            <h4 class="v-timeline-org">LIVE EXHIBITOR</h4>
+                            <p class="v-timeline-p">Designed and demonstrated Arduino-based prosthetic hand with servo motors, IR sensors, and 3D-printed components to industry professionals at IoT Expo 2025.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 06: CERTIFICATIONS -->
+        <section id="certifications" class="scene scroll-section" data-scene="capabilities">
+            <div class="scene-inner">
+                <span class="section-label font-mono">05 // CREDENTIALS</span>
+                <h2 class="section-title font-serif">Certifications</h2>
+                
+                <div class="certifications-wrapper font-mono">
+                    <span class="cert-badge">Principles of Generative AI</span>
+                    <span class="cert-badge">Deep Learning for Developers</span>
+                    <span class="cert-badge">Computer Vision 101</span>
+                    <span class="cert-badge">Artificial Intelligence Fundamentals</span>
+                    <span class="cert-badge">Prompt Engineering</span>
+                    <span class="cert-badge">Generative Models for Developers</span>
+                    <span class="cert-badge">OpenAI GPT-3 for Developers</span>
+                    <span class="cert-badge">Agile Scrum in Practice</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 07: CONTACT -->
+        <section id="contact" class="scene scroll-section" data-scene="contact">
+            <div class="scene-inner grid-two-cols">
+                <div class="contact-pitch">
+                    <span class="section-label font-mono">05 // CONTACT</span>
+                    <h2 class="section-title font-serif">Let's build something <br><span class="italic text-highlight">exceptional.</span></h2>
+                    <p class="contact-sub font-sans">Have a project, opportunity, or research collaboration in mind? Feel free to reach out. I would love to hear from you.</p>
+                    
+                    <div class="contact-details">
+                        <a href="mailto:singuharshith0@gmail.com" class="detail-link glow-card">
+                            <i data-lucide="mail"></i>
+                            <span class="font-mono">singuharshith0@gmail.com</span>
+                        </a>
+                        <a href="tel:+919618441867" class="detail-link glow-card">
+                            <i data-lucide="phone"></i>
+                            <span class="font-mono">+91 96184 41867</span>
+                        </a>
+                    </div>
+
+                    <!-- 2x2 grid of social link buttons -->
+                    <div class="social-links-grid font-mono">
+                        <a href="https://www.linkedin.com/in/harshith-singu-b7353b293/" target="_blank" class="social-btn" title="LinkedIn">
+                            LINKEDIN
+                        </a>
+                        <a href="https://github.com/singuharshith" target="_blank" class="social-btn" title="GitHub">
+                            GITHUB
+                        </a>
+                        <a href="https://leetcode.com/u/GB2023001114/" target="_blank" class="social-btn" title="LeetCode">
+                            LEETCODE
+                        </a>
+                        <a href="https://www.instagram.com/thisisharshith_?igsh=MTZ4eXdoYzJoMmJxbA==" target="_blank" class="social-btn" title="Instagram">
+                            INSTAGRAM
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-container glass-card">
+                    <h3 class="form-title font-serif">SEND MESSAGE</h3>
+                    <form id="portfolio-contact-form" class="font-mono">
+                        <div class="input-group">
+                            <input type="text" id="sender-name" name="from_name" required placeholder=" ">
+                            <label for="sender-name">YOUR NAME</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="form-email" name="from_email" required placeholder=" ">
+                            <label for="form-email">EMAIL ADDRESS</label>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="form-message" name="message" rows="4" required placeholder=" "></textarea>
+                            <label for="form-message">MESSAGE DETAILS</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary form-submit">
+                            <span>SEND MESSAGE &rarr;</span>
+                        </button>
+                    </form>
+                    <div id="form-feedback" class="form-feedback hide"></div>
+                </div>
+            </div>
+            
+            <footer class="scene-footer font-mono">
+                <span>&copy; 2026 HARSHITH SINGU // DESIGNED FOR EXCELLENCE.</span>
+                <span>AI SYSTEMS & INFERENCE RESEARCH</span>
+            </footer>
+        </section>
+
+    </main>
+
+    <!-- Custom Script -->
+    <script src="app.js"></script>
+</body>
+</html>
